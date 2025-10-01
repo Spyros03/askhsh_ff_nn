@@ -1,0 +1,9 @@
+data/
+models/
+plots/
+results/
+logs/
+norm_params/
+askhsh_ff_nn.egg-info
+.venv/
+__pycache__/

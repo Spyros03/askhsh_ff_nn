@@ -1,0 +1,49 @@
+NAME	HIDDEN LAYER SIZE	N HIDDEN LAYERS	ACTIVATION FUNCTION	NORM	DROPOUT	BATCH SIZE	EPOCHS	DATASET NORMALIZATION	TEST ERROR
+ff_nn_1	3000	3	gelu	layer	0.5	32	10	none	2.9775E-06
+ff_nn_2	7000	3	gelu	batch	0	32	30	none	6.5070E-05
+ff_nn_3	7000	3	gelu	batch	0.5	32	30	none	9.0153E-06
+ff_nn_4	10000	2	gelu	batch	0	32	30	none	4.7862E-05
+ff_nn_5	3000	3	gelu	batch	0.5	32	50	none	1.4697E-07
+ff_nn_6	3000	3	gelu	batch	0.5	32	20	input	2.8703e-06
+ff_nn_7	3000	3	gelu	layer	0.5	32	50	input	4.8587e-10
+ff_nn_8	6000	3	gelu	layer	0.5	64	50	input	5.4666e-06
+ff_nn_9	2000	2	gelu	layer	0.5	32	50	input	4.4735e-08
+ff_nn_10	2000	3	gelu	layer	0.5	32	50	input	6.9088e-09
+ff_nn_11	2000	3	gelu	none	0.5	32	50	input	5.8887e-05
+ff_nn_12	2000	3	gelu	none	0.5	32	20	input/output (z-score) x	3.7505e+01
+ff_nn_13	3000	3	gelu	layer	0.5	32	20	input/output (z-score) x	1.7855e-02
+ff_nn_14	7000	2	gelu	batch	0	32	20	input/output (z-score) x	3.8553e-04
+ff_nn_15	7000	2	gelu	none	0	32	20	input/output (z-score) x	1.2006e-04
+ff_nn_16	7000	2	relu	none	0	32	20	input/output (z-score) x	2.0671e-02
+ff_nn_17	7000	2	gelu	none	0	16	50	input/output (z-score) x	2.0649e-04
+ff_nn_v2_1	10000	2	gelu	layer	0.3	32	30	input (z-score) x	3.2058e-10
+ff_nn_v2_2	10000	2	gelu	layer	0.3	32	30	input/output (z-score) x	2.0337e-04
+ff_nn_v2_3	512	64	gelu	layer	0.3	32	30	input (z-score) x	5.2549e-10
+ff_nn_v2_4	512	64	gelu	layer	0.3	32	30	input/output (z-score x	1.9275e-04
+ff_nn_v2_5	512	64	gelu	layer	0.3	32	30	input/output (1e-6)	
+ff_nn_v2_6	512	64	gelu	layer	0.3	32	30	input (z-score)	2.5352e-10
+ff_nn_v2_7	512	64	gelu	layer	0.3	32	30	input/output (z-score)	3.3215e-04
+ff_nn_v2_7(2)	512	64	relu	layer	0.3	32	30	input/output (z-score)	1.3962e-02
+ff_nn_v2_8	512	128	relu	layer	0.4	32	30	input/output (z-score)	2.5943e-04
+ff_nn_v2_9	2048	16	relu	batch	0.25	32	120	input/output (z-score)	1.9011e-01
+ff_nn_v2_10	2048	16	relu	batch	0	32	30	input/output (z-score)	1.0447e-02
+ff_nn_v2_11	2048	16	relu	batch	0	32	30	input/output (z-score)	9.1250e-01
+ff_nn_v2_12	2048	16	relu	batch	0	32	30	input/output (z-score)	1.1823e-02
+ff_nn_v2_13	2048	16	relu	batch	0	32	120	input/output (z-score)	2.0461e-02
+ff_nn_v2_14	2048	16	relu	batch	0.3	32	30	input/output (z-score)	1.9483e-02
+ff_nn_v2_15	2048	16	gelu	batch	0	32	30	input/output (z-score)	8.9757e-01
+ff_nn_v2_16	2048	16	gelu	batch	0.1	32	42	input/output (z-score)	9.1260e-01
+ff_nn_v2_17	2048	16	gelu	batch	0.1	32	42	input/output (z-score)	9.1260e-01
+ff_nn_v2_18	2048	32	gelu	None	0	32	60	input/output (z-score)	9.8178e-01
+ff_nn_v2_19	2048	16	None	None	0	32	60	input/output (z-score)	8.8927e-01
+ff_nn_v2_20	2048	16	gelu	None	0	32	60	input/output (z-score)	9.8178e-01
+ff_nn_v2_21	2048	16	relu	None	0	32	120	input/output (z-score)	8.9320e-01
+ff_nn_v2_22	2048	16	relu	None	0	32	200	input/output (z-score)	8.9144e-01
+ff_nn_v2_23	2048	16	relu	None	0	32	200	input/output (z-score)	7.1158e-01
+ff_nn_v2_24	2048	16	relu	None	0	32	1000	input/output (z-score)	7.1436e-01
+ff_nn_v2_25	2048	16	relu	None	0	32	1000	input/output (z-score)	7.1436e-01
+ff_nn_v3_1 seed 15127	gradual	6	relu	None	0	32	1000	input/output (z-score)	9.7620e-01
+ff_nn_v3_2 seed 151927	gradual	6	relu	None	0	32	1000	input/output (z-score)	8.0797e-01
+ff_nn_v4_1	2048	16	gelu	None	0	32	60	input/output (z-score)	9.7620e-01
+ff_nn_v4_2	2048	16	gelu	None	0	32	60	input/output (z-score) fixed negative	9.7620e-01
+									
